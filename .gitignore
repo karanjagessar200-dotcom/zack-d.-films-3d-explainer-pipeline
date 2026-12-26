@@ -1,0 +1,15 @@
+# Dependencies and build output
+node_modules
+dist
+# rendered videos (out/final_short.mp4); videos you import into src/ are still tracked
+out/
+
+# Secrets: the optional ElevenLabs key lives in .env
+.env
+.env.*
+
+# QA stills and local noise
+qa_*.png
+*.log
+__pycache__/
+.DS_Store

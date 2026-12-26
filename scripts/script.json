@@ -1,0 +1,53 @@
+{
+  "title": "How an EpiPen stops anaphylaxis",
+  "voice": "en-US-AndrewNeural",
+  "rate": "-10%",
+  "outro_silence": 1.8,
+  "sections": [
+    {
+      "id": "hook",
+      "pause_after": 0.5,
+      "text": "During a severe allergic reaction, your own immune system can close your airway in minutes."
+    },
+    {
+      "id": "stage1",
+      "pause_after": 1.0,
+      "text": "Your body floods with histamine, causing blood vessels to leak and your throat tissue to swell shut."
+    },
+    {
+      "id": "stage2",
+      "pause_after": 1.4,
+      "text": "Jamming an EpiPen into your outer thigh injects pure epinephrine straight into the muscle for rapid absorption."
+    },
+    {
+      "id": "stage3",
+      "text": "Within seconds, it squeezes blood vessels back down and relaxes airway muscles—stopping your immune system from closing your airway."
+    }
+  ],
+  "cues": [
+    { "id": "severe", "section": "hook", "word": "severe" },
+    { "id": "immune", "section": "hook", "word": "immune" },
+    { "id": "close", "section": "hook", "word": "close" },
+    { "id": "minutes", "section": "hook", "word": "minutes" },
+    { "id": "floods", "section": "stage1", "word": "floods" },
+    { "id": "histamine", "section": "stage1", "word": "histamine" },
+    { "id": "blood", "section": "stage1", "word": "blood" },
+    { "id": "leak", "section": "stage1", "word": "leak" },
+    { "id": "throat", "section": "stage1", "word": "throat" },
+    { "id": "swell", "section": "stage1", "word": "swell" },
+    { "id": "shut", "section": "stage1", "word": "shut" },
+    { "id": "jamming", "section": "stage2", "word": "Jamming" },
+    { "id": "epipen", "section": "stage2", "word": "EpiPen" },
+    { "id": "outer", "section": "stage2", "word": "outer" },
+    { "id": "thigh", "section": "stage2", "word": "thigh" },
+    { "id": "injects", "section": "stage2", "word": "injects" },
+    { "id": "epinephrine", "section": "stage2", "word": "epinephrine" },
+    { "id": "muscle", "section": "stage2", "word": "muscle" },
+    { "id": "absorption", "section": "stage2", "word": "absorption" },
+    { "id": "within", "section": "stage3", "word": "Within" },
+    { "id": "squeezes", "section": "stage3", "word": "squeezes" },
+    { "id": "relaxes", "section": "stage3", "word": "relaxes" },
+    { "id": "stopping", "section": "stage3", "word": "stopping" },
+    { "id": "closing", "section": "stage3", "word": "closing" }
+  ]
+}

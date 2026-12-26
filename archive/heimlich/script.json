@@ -1,0 +1,134 @@
+{
+  "title": "Why the Heimlich maneuver works",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+13%",
+  "sections": [
+    {
+      "id": "hook",
+      "text": "Your lungs never fully empty, and that hidden air can save your life."
+    },
+    {
+      "id": "stage1",
+      "text": "When a chunk of food jams your windpipe, nothing gets in or out. Your blood oxygen plummets, your heart races, and within about four minutes, brain cells start dying."
+    },
+    {
+      "id": "stage2",
+      "text": "But your lungs are still holding over a liter of trapped air. A fist driven hard up under the ribs slams the diaphragm upward like a piston."
+    },
+    {
+      "id": "stage3",
+      "text": "The lungs get squeezed. Pressure spikes. And that trapped air blasts up the windpipe, launching the food out like a cork from a bottle."
+    },
+    {
+      "id": "twist",
+      "text": "It's a forced cough, and it only works because..."
+    }
+  ],
+  "cues": [
+    {
+      "id": "hookHidden",
+      "section": "hook",
+      "word": "hidden"
+    },
+    {
+      "id": "jam",
+      "section": "stage1",
+      "word": "jams"
+    },
+    {
+      "id": "blocked",
+      "section": "stage1",
+      "word": "nothing"
+    },
+    {
+      "id": "oxygen",
+      "section": "stage1",
+      "word": "oxygen"
+    },
+    {
+      "id": "plummets",
+      "section": "stage1",
+      "word": "plummets"
+    },
+    {
+      "id": "heart",
+      "section": "stage1",
+      "word": "heart"
+    },
+    {
+      "id": "fourMinutes",
+      "section": "stage1",
+      "word": "four"
+    },
+    {
+      "id": "brain",
+      "section": "stage1",
+      "word": "brain"
+    },
+    {
+      "id": "dying",
+      "section": "stage1",
+      "word": "dying"
+    },
+    {
+      "id": "liter",
+      "section": "stage2",
+      "word": "liter"
+    },
+    {
+      "id": "fist",
+      "section": "stage2",
+      "word": "fist"
+    },
+    {
+      "id": "ribs",
+      "section": "stage2",
+      "word": "ribs"
+    },
+    {
+      "id": "slams",
+      "section": "stage2",
+      "word": "slams"
+    },
+    {
+      "id": "piston",
+      "section": "stage2",
+      "word": "piston"
+    },
+    {
+      "id": "squeezed",
+      "section": "stage3",
+      "word": "squeezed"
+    },
+    {
+      "id": "pressure",
+      "section": "stage3",
+      "word": "pressure"
+    },
+    {
+      "id": "blasts",
+      "section": "stage3",
+      "word": "blasts"
+    },
+    {
+      "id": "launching",
+      "section": "stage3",
+      "word": "launching"
+    },
+    {
+      "id": "cork",
+      "section": "stage3",
+      "word": "cork"
+    },
+    {
+      "id": "cough",
+      "section": "twist",
+      "word": "forced"
+    },
+    {
+      "id": "because",
+      "section": "twist",
+      "word": "because"
+    }
+  ]
+}

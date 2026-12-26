@@ -1,0 +1,48 @@
+{
+  "name": "user",
+  "version": "1.0.0",
+  "description": "3D x-ray explainer Short: how an epinephrine auto-injector reopens a closing airway",
+  "repository": {},
+  "license": "UNLICENSED",
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "private": true,
+  "dependencies": {
+    "@react-three/fiber": "^9.8.2",
+    "@remotion/cli": "4.0.548",
+    "@remotion/fonts": "4.0.548",
+    "@remotion/media": "4.0.548",
+    "@remotion/three": "4.0.548",
+    "@types/three": "^0.187.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.548",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "4.0.548",
+    "@types/react": "19.3.0",
+    "@types/web": "0.0.166",
+    "eslint": "10.15.0",
+    "prettier": "3.8.1",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion bundle",
+    "upgrade": "remotion upgrade",
+    "lint": "eslint src && tsc",
+    "audio": "python3 scripts/generate_audio.py",
+    "sfx": "python3 scripts/generate_sfx.py",
+    "assets": "npm run audio && npm run sfx",
+    "typecheck": "tsc --noEmit",
+    "qa": "remotion still MainShort qa_hook.png --frame=15 && remotion still MainShort qa_mid1.png --frame=360 && remotion still MainShort qa_climax.png --frame=900 && remotion still MainShort qa_end.png --frame=1500",
+    "render": "remotion render MainShort out/final_short.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p",
+    "master": "ffmpeg -y -i out/final_short.mp4 -vf \"scale=in_range=full:out_range=tv,format=yuv420p\" -c:v libx264 -crf 18 -preset slow -profile:v high -color_range tv -colorspace bt709 -color_primaries bt709 -color_trc bt709 -movflags +faststart -af volume=3.3dB,alimiter=limit=0.84:attack=5:release=60:level=disabled -c:a aac -b:a 320k out/final_short_master.mp4 && mv out/final_short_master.mp4 out/final_short.mp4",
+    "build:short": "npm run typecheck && npm run render && npm run master"
+  },
+  "allowScripts": {
+    "esbuild": false
+  }
+}

@@ -1,0 +1,532 @@
+{
+  "duration": 30.6,
+  "words": [
+    {
+      "word": "During",
+      "start": 0.1,
+      "end": 0.475,
+      "section": "hook",
+      "pause": false
+    },
+    {
+      "word": "a",
+      "start": 0.489,
+      "end": 0.544,
+      "section": "hook",
+      "pause": false
+    },
+    {
+      "word": "severe",
+      "start": 0.558,
+      "end": 0.975,
+      "section": "hook",
+      "pause": false
+    },
+    {
+      "word": "allergic",
+      "start": 0.989,
+      "end": 1.419,
+      "section": "hook",
+      "pause": false
+    },
+    {
+      "word": "reaction",
+      "start": 1.433,
+      "end": 2.003,
+      "section": "hook",
+      "pause": true
+    },
+    {
+      "word": "your",
+      "start": 2.253,
+      "end": 2.461,
+      "section": "hook",
+      "pause": false
+    },
+    {
+      "word": "own",
+      "start": 2.489,
+      "end": 2.656,
+      "section": "hook",
+      "pause": false
+    },
+    {
+      "word": "immune",
+      "start": 2.669,
+      "end": 3.044,
+      "section": "hook",
+      "pause": false
+    },
+    {
+      "word": "system",
+      "start": 3.058,
+      "end": 3.447,
+      "section": "hook",
+      "pause": false
+    },
+    {
+      "word": "can",
+      "start": 3.461,
+      "end": 3.642,
+      "section": "hook",
+      "pause": false
+    },
+    {
+      "word": "close",
+      "start": 3.656,
+      "end": 4.072,
+      "section": "hook",
+      "pause": false
+    },
+    {
+      "word": "your",
+      "start": 4.086,
+      "end": 4.239,
+      "section": "hook",
+      "pause": false
+    },
+    {
+      "word": "airway",
+      "start": 4.253,
+      "end": 4.711,
+      "section": "hook",
+      "pause": false
+    },
+    {
+      "word": "in",
+      "start": 4.725,
+      "end": 4.836,
+      "section": "hook",
+      "pause": false
+    },
+    {
+      "word": "minutes",
+      "start": 4.85,
+      "end": 5.336,
+      "section": "hook",
+      "pause": true
+    },
+    {
+      "word": "Your",
+      "start": 6.056,
+      "end": 6.306,
+      "section": "stage1",
+      "pause": false
+    },
+    {
+      "word": "body",
+      "start": 6.32,
+      "end": 6.626,
+      "section": "stage1",
+      "pause": false
+    },
+    {
+      "word": "floods",
+      "start": 6.639,
+      "end": 6.987,
+      "section": "stage1",
+      "pause": false
+    },
+    {
+      "word": "with",
+      "start": 7.001,
+      "end": 7.126,
+      "section": "stage1",
+      "pause": false
+    },
+    {
+      "word": "histamine",
+      "start": 7.139,
+      "end": 7.681,
+      "section": "stage1",
+      "pause": true
+    },
+    {
+      "word": "causing",
+      "start": 8.001,
+      "end": 8.445,
+      "section": "stage1",
+      "pause": false
+    },
+    {
+      "word": "blood",
+      "start": 8.459,
+      "end": 8.737,
+      "section": "stage1",
+      "pause": false
+    },
+    {
+      "word": "vessels",
+      "start": 8.751,
+      "end": 9.153,
+      "section": "stage1",
+      "pause": false
+    },
+    {
+      "word": "to",
+      "start": 9.167,
+      "end": 9.292,
+      "section": "stage1",
+      "pause": false
+    },
+    {
+      "word": "leak",
+      "start": 9.306,
+      "end": 9.653,
+      "section": "stage1",
+      "pause": false
+    },
+    {
+      "word": "and",
+      "start": 9.737,
+      "end": 9.862,
+      "section": "stage1",
+      "pause": false
+    },
+    {
+      "word": "your",
+      "start": 9.876,
+      "end": 9.987,
+      "section": "stage1",
+      "pause": false
+    },
+    {
+      "word": "throat",
+      "start": 10.001,
+      "end": 10.362,
+      "section": "stage1",
+      "pause": false
+    },
+    {
+      "word": "tissue",
+      "start": 10.376,
+      "end": 10.751,
+      "section": "stage1",
+      "pause": false
+    },
+    {
+      "word": "to",
+      "start": 10.764,
+      "end": 10.848,
+      "section": "stage1",
+      "pause": false
+    },
+    {
+      "word": "swell",
+      "start": 10.862,
+      "end": 11.195,
+      "section": "stage1",
+      "pause": false
+    },
+    {
+      "word": "shut",
+      "start": 11.209,
+      "end": 11.626,
+      "section": "stage1",
+      "pause": true
+    },
+    {
+      "word": "Jamming",
+      "start": 12.846,
+      "end": 13.304,
+      "section": "stage2",
+      "pause": false
+    },
+    {
+      "word": "an",
+      "start": 13.318,
+      "end": 13.443,
+      "section": "stage2",
+      "pause": false
+    },
+    {
+      "word": "EpiPen",
+      "start": 13.457,
+      "end": 14.026,
+      "section": "stage2",
+      "pause": false
+    },
+    {
+      "word": "into",
+      "start": 14.04,
+      "end": 14.276,
+      "section": "stage2",
+      "pause": false
+    },
+    {
+      "word": "your",
+      "start": 14.29,
+      "end": 14.471,
+      "section": "stage2",
+      "pause": false
+    },
+    {
+      "word": "outer",
+      "start": 14.484,
+      "end": 14.762,
+      "section": "stage2",
+      "pause": false
+    },
+    {
+      "word": "thigh",
+      "start": 14.776,
+      "end": 15.04,
+      "section": "stage2",
+      "pause": false
+    },
+    {
+      "word": "injects",
+      "start": 15.054,
+      "end": 15.484,
+      "section": "stage2",
+      "pause": false
+    },
+    {
+      "word": "pure",
+      "start": 15.498,
+      "end": 15.846,
+      "section": "stage2",
+      "pause": false
+    },
+    {
+      "word": "epinephrine",
+      "start": 15.859,
+      "end": 16.401,
+      "section": "stage2",
+      "pause": false
+    },
+    {
+      "word": "straight",
+      "start": 16.415,
+      "end": 16.846,
+      "section": "stage2",
+      "pause": false
+    },
+    {
+      "word": "into",
+      "start": 16.859,
+      "end": 17.054,
+      "section": "stage2",
+      "pause": false
+    },
+    {
+      "word": "the",
+      "start": 17.068,
+      "end": 17.151,
+      "section": "stage2",
+      "pause": false
+    },
+    {
+      "word": "muscle",
+      "start": 17.165,
+      "end": 17.582,
+      "section": "stage2",
+      "pause": false
+    },
+    {
+      "word": "for",
+      "start": 17.596,
+      "end": 17.776,
+      "section": "stage2",
+      "pause": false
+    },
+    {
+      "word": "rapid",
+      "start": 17.79,
+      "end": 18.123,
+      "section": "stage2",
+      "pause": false
+    },
+    {
+      "word": "absorption",
+      "start": 18.137,
+      "end": 18.762,
+      "section": "stage2",
+      "pause": true
+    },
+    {
+      "word": "Within",
+      "start": 20.382,
+      "end": 20.799,
+      "section": "stage3",
+      "pause": false
+    },
+    {
+      "word": "seconds",
+      "start": 20.813,
+      "end": 21.396,
+      "section": "stage3",
+      "pause": true
+    },
+    {
+      "word": "it",
+      "start": 21.535,
+      "end": 21.632,
+      "section": "stage3",
+      "pause": false
+    },
+    {
+      "word": "squeezes",
+      "start": 21.646,
+      "end": 22.216,
+      "section": "stage3",
+      "pause": false
+    },
+    {
+      "word": "blood",
+      "start": 22.229,
+      "end": 22.535,
+      "section": "stage3",
+      "pause": false
+    },
+    {
+      "word": "vessels",
+      "start": 22.549,
+      "end": 22.979,
+      "section": "stage3",
+      "pause": false
+    },
+    {
+      "word": "back",
+      "start": 22.993,
+      "end": 23.341,
+      "section": "stage3",
+      "pause": false
+    },
+    {
+      "word": "down",
+      "start": 23.354,
+      "end": 23.813,
+      "section": "stage3",
+      "pause": false
+    },
+    {
+      "word": "and",
+      "start": 23.854,
+      "end": 23.979,
+      "section": "stage3",
+      "pause": false
+    },
+    {
+      "word": "relaxes",
+      "start": 23.993,
+      "end": 24.646,
+      "section": "stage3",
+      "pause": false
+    },
+    {
+      "word": "airway",
+      "start": 24.66,
+      "end": 25.007,
+      "section": "stage3",
+      "pause": false
+    },
+    {
+      "word": "muscles",
+      "start": 25.021,
+      "end": 25.591,
+      "section": "stage3",
+      "pause": true
+    },
+    {
+      "word": "stopping",
+      "start": 25.924,
+      "end": 26.354,
+      "section": "stage3",
+      "pause": false
+    },
+    {
+      "word": "your",
+      "start": 26.368,
+      "end": 26.493,
+      "section": "stage3",
+      "pause": false
+    },
+    {
+      "word": "immune",
+      "start": 26.507,
+      "end": 26.896,
+      "section": "stage3",
+      "pause": false
+    },
+    {
+      "word": "system",
+      "start": 26.91,
+      "end": 27.327,
+      "section": "stage3",
+      "pause": false
+    },
+    {
+      "word": "from",
+      "start": 27.341,
+      "end": 27.493,
+      "section": "stage3",
+      "pause": false
+    },
+    {
+      "word": "closing",
+      "start": 27.507,
+      "end": 27.979,
+      "section": "stage3",
+      "pause": false
+    },
+    {
+      "word": "your",
+      "start": 27.993,
+      "end": 28.146,
+      "section": "stage3",
+      "pause": false
+    },
+    {
+      "word": "airway",
+      "start": 28.16,
+      "end": 28.646,
+      "section": "stage3",
+      "pause": true
+    }
+  ],
+  "sections": {
+    "hook": {
+      "start": 0.1,
+      "end": 5.336
+    },
+    "stage1": {
+      "start": 6.056,
+      "end": 11.626
+    },
+    "stage2": {
+      "start": 12.846,
+      "end": 18.762
+    },
+    "stage3": {
+      "start": 20.382,
+      "end": 28.646
+    }
+  },
+  "cues": {
+    "severe": 0.558,
+    "immune": 2.669,
+    "close": 3.656,
+    "minutes": 4.85,
+    "floods": 6.639,
+    "histamine": 7.139,
+    "blood": 8.459,
+    "leak": 9.306,
+    "throat": 10.001,
+    "swell": 10.862,
+    "shut": 11.209,
+    "jamming": 12.846,
+    "epipen": 13.457,
+    "outer": 14.484,
+    "thigh": 14.776,
+    "injects": 15.054,
+    "epinephrine": 15.859,
+    "muscle": 17.165,
+    "absorption": 18.137,
+    "within": 20.382,
+    "squeezes": 21.646,
+    "relaxes": 23.993,
+    "stopping": 25.924,
+    "closing": 27.507
+  }
+}

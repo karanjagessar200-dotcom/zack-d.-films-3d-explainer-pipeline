@@ -1,0 +1,764 @@
+{
+  "duration": 28.68,
+  "words": [
+    {
+      "word": "Your",
+      "start": 0.1,
+      "end": 0.299,
+      "section": "hook",
+      "pause": false
+    },
+    {
+      "word": "lungs",
+      "start": 0.31,
+      "end": 0.565,
+      "section": "hook",
+      "pause": false
+    },
+    {
+      "word": "never",
+      "start": 0.576,
+      "end": 0.819,
+      "section": "hook",
+      "pause": false
+    },
+    {
+      "word": "fully",
+      "start": 0.83,
+      "end": 1.14,
+      "section": "hook",
+      "pause": false
+    },
+    {
+      "word": "empty",
+      "start": 1.151,
+      "end": 1.472,
+      "section": "hook",
+      "pause": true
+    },
+    {
+      "word": "and",
+      "start": 1.671,
+      "end": 1.759,
+      "section": "hook",
+      "pause": false
+    },
+    {
+      "word": "that",
+      "start": 1.77,
+      "end": 1.881,
+      "section": "hook",
+      "pause": false
+    },
+    {
+      "word": "hidden",
+      "start": 1.892,
+      "end": 2.158,
+      "section": "hook",
+      "pause": false
+    },
+    {
+      "word": "air",
+      "start": 2.169,
+      "end": 2.312,
+      "section": "hook",
+      "pause": false
+    },
+    {
+      "word": "can",
+      "start": 2.323,
+      "end": 2.434,
+      "section": "hook",
+      "pause": false
+    },
+    {
+      "word": "save",
+      "start": 2.445,
+      "end": 2.666,
+      "section": "hook",
+      "pause": false
+    },
+    {
+      "word": "your",
+      "start": 2.677,
+      "end": 2.788,
+      "section": "hook",
+      "pause": false
+    },
+    {
+      "word": "life",
+      "start": 2.799,
+      "end": 3.131,
+      "section": "hook",
+      "pause": true
+    },
+    {
+      "word": "When",
+      "start": 3.446,
+      "end": 3.612,
+      "section": "stage1",
+      "pause": false
+    },
+    {
+      "word": "a",
+      "start": 3.623,
+      "end": 3.667,
+      "section": "stage1",
+      "pause": false
+    },
+    {
+      "word": "chunk",
+      "start": 3.678,
+      "end": 3.877,
+      "section": "stage1",
+      "pause": false
+    },
+    {
+      "word": "of",
+      "start": 3.889,
+      "end": 3.955,
+      "section": "stage1",
+      "pause": false
+    },
+    {
+      "word": "food",
+      "start": 3.966,
+      "end": 4.165,
+      "section": "stage1",
+      "pause": false
+    },
+    {
+      "word": "jams",
+      "start": 4.176,
+      "end": 4.453,
+      "section": "stage1",
+      "pause": false
+    },
+    {
+      "word": "your",
+      "start": 4.464,
+      "end": 4.552,
+      "section": "stage1",
+      "pause": false
+    },
+    {
+      "word": "windpipe",
+      "start": 4.563,
+      "end": 4.973,
+      "section": "stage1",
+      "pause": true
+    },
+    {
+      "word": "nothing",
+      "start": 5.172,
+      "end": 5.426,
+      "section": "stage1",
+      "pause": false
+    },
+    {
+      "word": "gets",
+      "start": 5.437,
+      "end": 5.636,
+      "section": "stage1",
+      "pause": false
+    },
+    {
+      "word": "in",
+      "start": 5.647,
+      "end": 5.824,
+      "section": "stage1",
+      "pause": false
+    },
+    {
+      "word": "or",
+      "start": 5.846,
+      "end": 5.968,
+      "section": "stage1",
+      "pause": false
+    },
+    {
+      "word": "out",
+      "start": 5.979,
+      "end": 6.211,
+      "section": "stage1",
+      "pause": true
+    },
+    {
+      "word": "Your",
+      "start": 6.532,
+      "end": 6.72,
+      "section": "stage1",
+      "pause": false
+    },
+    {
+      "word": "blood",
+      "start": 6.731,
+      "end": 6.953,
+      "section": "stage1",
+      "pause": false
+    },
+    {
+      "word": "oxygen",
+      "start": 6.964,
+      "end": 7.362,
+      "section": "stage1",
+      "pause": false
+    },
+    {
+      "word": "plummets",
+      "start": 7.373,
+      "end": 7.86,
+      "section": "stage1",
+      "pause": true
+    },
+    {
+      "word": "your",
+      "start": 8.037,
+      "end": 8.114,
+      "section": "stage1",
+      "pause": false
+    },
+    {
+      "word": "heart",
+      "start": 8.125,
+      "end": 8.369,
+      "section": "stage1",
+      "pause": false
+    },
+    {
+      "word": "races",
+      "start": 8.38,
+      "end": 8.844,
+      "section": "stage1",
+      "pause": true
+    },
+    {
+      "word": "and",
+      "start": 9.032,
+      "end": 9.143,
+      "section": "stage1",
+      "pause": false
+    },
+    {
+      "word": "within",
+      "start": 9.154,
+      "end": 9.386,
+      "section": "stage1",
+      "pause": false
+    },
+    {
+      "word": "about",
+      "start": 9.397,
+      "end": 9.607,
+      "section": "stage1",
+      "pause": false
+    },
+    {
+      "word": "four",
+      "start": 9.619,
+      "end": 9.873,
+      "section": "stage1",
+      "pause": false
+    },
+    {
+      "word": "minutes",
+      "start": 9.884,
+      "end": 10.293,
+      "section": "stage1",
+      "pause": true
+    },
+    {
+      "word": "brain",
+      "start": 10.559,
+      "end": 10.824,
+      "section": "stage1",
+      "pause": false
+    },
+    {
+      "word": "cells",
+      "start": 10.835,
+      "end": 11.101,
+      "section": "stage1",
+      "pause": false
+    },
+    {
+      "word": "start",
+      "start": 11.112,
+      "end": 11.333,
+      "section": "stage1",
+      "pause": false
+    },
+    {
+      "word": "dying",
+      "start": 11.344,
+      "end": 11.632,
+      "section": "stage1",
+      "pause": true
+    },
+    {
+      "word": "But",
+      "start": 11.953,
+      "end": 12.096,
+      "section": "stage2",
+      "pause": false
+    },
+    {
+      "word": "your",
+      "start": 12.108,
+      "end": 12.218,
+      "section": "stage2",
+      "pause": false
+    },
+    {
+      "word": "lungs",
+      "start": 12.229,
+      "end": 12.461,
+      "section": "stage2",
+      "pause": false
+    },
+    {
+      "word": "are",
+      "start": 12.473,
+      "end": 12.55,
+      "section": "stage2",
+      "pause": false
+    },
+    {
+      "word": "still",
+      "start": 12.561,
+      "end": 12.827,
+      "section": "stage2",
+      "pause": false
+    },
+    {
+      "word": "holding",
+      "start": 12.838,
+      "end": 13.147,
+      "section": "stage2",
+      "pause": false
+    },
+    {
+      "word": "over",
+      "start": 13.158,
+      "end": 13.38,
+      "section": "stage2",
+      "pause": false
+    },
+    {
+      "word": "a",
+      "start": 13.391,
+      "end": 13.468,
+      "section": "stage2",
+      "pause": false
+    },
+    {
+      "word": "liter",
+      "start": 13.479,
+      "end": 13.811,
+      "section": "stage2",
+      "pause": false
+    },
+    {
+      "word": "of",
+      "start": 13.822,
+      "end": 13.889,
+      "section": "stage2",
+      "pause": false
+    },
+    {
+      "word": "trapped",
+      "start": 13.9,
+      "end": 14.254,
+      "section": "stage2",
+      "pause": false
+    },
+    {
+      "word": "air",
+      "start": 14.265,
+      "end": 14.486,
+      "section": "stage2",
+      "pause": true
+    },
+    {
+      "word": "A",
+      "start": 14.807,
+      "end": 14.95,
+      "section": "stage2",
+      "pause": false
+    },
+    {
+      "word": "fist",
+      "start": 14.961,
+      "end": 15.216,
+      "section": "stage2",
+      "pause": false
+    },
+    {
+      "word": "driven",
+      "start": 15.227,
+      "end": 15.459,
+      "section": "stage2",
+      "pause": false
+    },
+    {
+      "word": "hard",
+      "start": 15.47,
+      "end": 15.725,
+      "section": "stage2",
+      "pause": false
+    },
+    {
+      "word": "up",
+      "start": 15.736,
+      "end": 15.891,
+      "section": "stage2",
+      "pause": false
+    },
+    {
+      "word": "under",
+      "start": 15.913,
+      "end": 16.046,
+      "section": "stage2",
+      "pause": false
+    },
+    {
+      "word": "the",
+      "start": 16.057,
+      "end": 16.145,
+      "section": "stage2",
+      "pause": false
+    },
+    {
+      "word": "ribs",
+      "start": 16.156,
+      "end": 16.422,
+      "section": "stage2",
+      "pause": false
+    },
+    {
+      "word": "slams",
+      "start": 16.488,
+      "end": 16.809,
+      "section": "stage2",
+      "pause": false
+    },
+    {
+      "word": "the",
+      "start": 16.82,
+      "end": 16.908,
+      "section": "stage2",
+      "pause": false
+    },
+    {
+      "word": "diaphragm",
+      "start": 16.919,
+      "end": 17.461,
+      "section": "stage2",
+      "pause": false
+    },
+    {
+      "word": "upward",
+      "start": 17.495,
+      "end": 17.793,
+      "section": "stage2",
+      "pause": false
+    },
+    {
+      "word": "like",
+      "start": 17.804,
+      "end": 17.959,
+      "section": "stage2",
+      "pause": false
+    },
+    {
+      "word": "a",
+      "start": 17.97,
+      "end": 18.015,
+      "section": "stage2",
+      "pause": false
+    },
+    {
+      "word": "piston",
+      "start": 18.026,
+      "end": 18.413,
+      "section": "stage2",
+      "pause": true
+    },
+    {
+      "word": "The",
+      "start": 18.734,
+      "end": 18.877,
+      "section": "stage3",
+      "pause": false
+    },
+    {
+      "word": "lungs",
+      "start": 18.889,
+      "end": 19.154,
+      "section": "stage3",
+      "pause": false
+    },
+    {
+      "word": "get",
+      "start": 19.165,
+      "end": 19.298,
+      "section": "stage3",
+      "pause": false
+    },
+    {
+      "word": "squeezed",
+      "start": 19.309,
+      "end": 19.807,
+      "section": "stage3",
+      "pause": true
+    },
+    {
+      "word": "Pressure",
+      "start": 20.127,
+      "end": 20.492,
+      "section": "stage3",
+      "pause": false
+    },
+    {
+      "word": "spikes",
+      "start": 20.504,
+      "end": 21.012,
+      "section": "stage3",
+      "pause": true
+    },
+    {
+      "word": "And",
+      "start": 21.333,
+      "end": 21.499,
+      "section": "stage3",
+      "pause": false
+    },
+    {
+      "word": "that",
+      "start": 21.51,
+      "end": 21.61,
+      "section": "stage3",
+      "pause": false
+    },
+    {
+      "word": "trapped",
+      "start": 21.621,
+      "end": 21.964,
+      "section": "stage3",
+      "pause": false
+    },
+    {
+      "word": "air",
+      "start": 21.975,
+      "end": 22.096,
+      "section": "stage3",
+      "pause": false
+    },
+    {
+      "word": "blasts",
+      "start": 22.108,
+      "end": 22.45,
+      "section": "stage3",
+      "pause": false
+    },
+    {
+      "word": "up",
+      "start": 22.462,
+      "end": 22.55,
+      "section": "stage3",
+      "pause": false
+    },
+    {
+      "word": "the",
+      "start": 22.561,
+      "end": 22.638,
+      "section": "stage3",
+      "pause": false
+    },
+    {
+      "word": "windpipe",
+      "start": 22.65,
+      "end": 23.092,
+      "section": "stage3",
+      "pause": true
+    },
+    {
+      "word": "launching",
+      "start": 23.402,
+      "end": 23.723,
+      "section": "stage3",
+      "pause": false
+    },
+    {
+      "word": "the",
+      "start": 23.734,
+      "end": 23.8,
+      "section": "stage3",
+      "pause": false
+    },
+    {
+      "word": "food",
+      "start": 23.811,
+      "end": 24.11,
+      "section": "stage3",
+      "pause": false
+    },
+    {
+      "word": "out",
+      "start": 24.121,
+      "end": 24.276,
+      "section": "stage3",
+      "pause": false
+    },
+    {
+      "word": "like",
+      "start": 24.287,
+      "end": 24.408,
+      "section": "stage3",
+      "pause": false
+    },
+    {
+      "word": "a",
+      "start": 24.419,
+      "end": 24.464,
+      "section": "stage3",
+      "pause": false
+    },
+    {
+      "word": "cork",
+      "start": 24.475,
+      "end": 24.773,
+      "section": "stage3",
+      "pause": false
+    },
+    {
+      "word": "from",
+      "start": 24.785,
+      "end": 24.906,
+      "section": "stage3",
+      "pause": false
+    },
+    {
+      "word": "a",
+      "start": 24.917,
+      "end": 24.962,
+      "section": "stage3",
+      "pause": false
+    },
+    {
+      "word": "bottle",
+      "start": 24.973,
+      "end": 25.36,
+      "section": "stage3",
+      "pause": true
+    },
+    {
+      "word": "It's",
+      "start": 25.681,
+      "end": 25.869,
+      "section": "twist",
+      "pause": false
+    },
+    {
+      "word": "a",
+      "start": 25.88,
+      "end": 25.924,
+      "section": "twist",
+      "pause": false
+    },
+    {
+      "word": "forced",
+      "start": 25.935,
+      "end": 26.211,
+      "section": "twist",
+      "pause": false
+    },
+    {
+      "word": "cough",
+      "start": 26.223,
+      "end": 26.599,
+      "section": "twist",
+      "pause": true
+    },
+    {
+      "word": "and",
+      "start": 26.831,
+      "end": 26.897,
+      "section": "twist",
+      "pause": false
+    },
+    {
+      "word": "it",
+      "start": 26.908,
+      "end": 26.986,
+      "section": "twist",
+      "pause": false
+    },
+    {
+      "word": "only",
+      "start": 26.997,
+      "end": 27.196,
+      "section": "twist",
+      "pause": false
+    },
+    {
+      "word": "works",
+      "start": 27.207,
+      "end": 27.473,
+      "section": "twist",
+      "pause": false
+    },
+    {
+      "word": "because",
+      "start": 27.484,
+      "end": 27.992,
+      "section": "twist",
+      "pause": true
+    }
+  ],
+  "sections": {
+    "hook": {
+      "start": 0.1,
+      "end": 3.131
+    },
+    "stage1": {
+      "start": 3.446,
+      "end": 11.632
+    },
+    "stage2": {
+      "start": 11.953,
+      "end": 18.413
+    },
+    "stage3": {
+      "start": 18.734,
+      "end": 25.36
+    },
+    "twist": {
+      "start": 25.681,
+      "end": 27.992
+    }
+  },
+  "cues": {
+    "hookHidden": 1.892,
+    "jam": 4.176,
+    "blocked": 5.172,
+    "oxygen": 6.964,
+    "plummets": 7.373,
+    "heart": 8.125,
+    "fourMinutes": 9.619,
+    "brain": 10.559,
+    "dying": 11.344,
+    "liter": 13.479,
+    "fist": 14.961,
+    "ribs": 16.156,
+    "slams": 16.488,
+    "piston": 18.026,
+    "squeezed": 19.309,
+    "pressure": 20.127,
+    "blasts": 22.108,
+    "launching": 23.402,
+    "cork": 24.475,
+    "cough": 25.935,
+    "because": 27.484
+  }
+}
